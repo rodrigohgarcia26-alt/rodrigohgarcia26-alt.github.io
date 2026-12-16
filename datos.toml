@@ -2,17 +2,17 @@
 
 # Tu nombre EXACTAMENTE como aparece en tu Constancia de Situación Fiscal del SAT
 # (mismo orden, acentos y apellidos). Meta lo compara letra por letra.
-nombre_legal = "FALTA"
+nombre_legal = "Rodrigo Hilario García"
 
 # Cómo te presentas en la página (puede ser el mismo nombre o uno más corto)
-nombre_corto = "FALTA"
+nombre_corto = "Rodrigo Hilario García"
 
 # Ciudad y estado (no hace falta tu domicilio completo en la página)
-ciudad = "FALTA"
+ciudad = "Oaxaca de Juárez, Oaxaca"
 
 # Contacto público. Deja "" en lo que no quieras mostrar, pero al menos uno debe estar lleno.
 correo = ""
-whatsapp = ""          # 10 dígitos, ej. 9511234567
+whatsapp = "9514935716"          # 10 dígitos, ej. 9511234567
 
 # Código que da Meta para verificar el dominio (Centro de seguridad → Dominios). Déjalo vacío hasta que Meta lo pida.
 meta_verificacion = ""
