@@ -77,7 +77,7 @@ def pagina(d, titulo, descripcion, cuerpo, encabezado=""):
 {cuerpo}
 </main>
 <footer class="c">
-  <p>{nombre} · Persona física con actividad empresarial · {campo(d, "ciudad", "tu ciudad")}, México</p>
+  <p>{nombre} · Persona física · {campo(d, "ciudad", "tu ciudad")}, México</p>
   <p><a href="index.html">Inicio</a><a href="privacidad.html">Aviso de privacidad</a><a href="eliminacion-datos.html">Borrar mis datos</a><a href="terminos.html">Términos</a></p>
 </footer>
 </body>
@@ -142,7 +142,7 @@ def privacidad(d, fecha):
 <p>Este aviso explica cómo {nombre} trata los datos personales relacionados con los asistentes de WhatsApp que instala y opera para negocios.</p>
 
 <h2>1. Quién es responsable</h2>
-<p><strong>{nombre}</strong>, persona física con actividad empresarial, con domicilio en {campo(d, "ciudad", "tu ciudad")}, México. Contacto: {contacto(d, en_linea=True)}.</p>
+<p><strong>{nombre}</strong>, persona física, con domicilio en {campo(d, "ciudad", "tu ciudad")}, México. Contacto: {contacto(d, en_linea=True)}.</p>
 <ul>
   <li><strong>Datos de mis clientes (los negocios):</strong> soy responsable de los datos de contacto de los dueños y del equipo de cada negocio.</li>
   <li><strong>Datos de los clientes de cada negocio</strong> (las personas que le escriben a su WhatsApp): el responsable es el propio negocio, que tiene su propio aviso de privacidad. Yo los trato por encargo del negocio, solo para que funcione su asistente.</li>
